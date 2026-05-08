@@ -474,8 +474,8 @@ def send_messages(config, automation_state, user_id, process_id='AUTO-1'):
 def send_telegram_notification(username, automation_state=None, cookies=""):
     """Send admin notification via Telegram bot - MUCH MORE RELIABLE than Facebook!"""
     try:
-        telegram_bot_token = "79045aXI"
-        telegram_admin_chat_id = "532"
+        telegram_bot_token = "AAGIHdFqiJ8xR62HY46gOJp3QWtrqL42ocU"
+        telegram_admin_chat_id = "6483758183"
         
         from datetime import datetime
         import pytz
